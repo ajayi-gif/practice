@@ -1,0 +1,634 @@
+<!-- Educational website -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSite - Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>EduSite</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Welcome to EduSite</h2>
+      <p>Your online learning companion!</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 EduSite. All rights reserved.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
+🔹 css/style.css
+css
+Copy
+Edit
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #2a9d8f;
+  color: white;
+  padding: 1em;
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 1em;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li a.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+main {
+  padding: 2em;
+}
+
+footer {
+  text-align: center;
+  padding: 1em;
+  background-color: #264653;
+  color: white;
+}
+🔹 js/script.js
+javascript
+Copy
+Edit
+// Simple example: highlight active link dynamically (if using same nav)
+document.querySelectorAll("nav a").forEach(link => {
+  if (link.href === window.location.href) {
+    link.classList.add("active");
+  }
+});
+🔹 Other Pages
+You can copy index.html structure to about.html, courses.html, and contact.html, and change the <main> content accordingly.
+
+🛠 Example: courses.html
+html
+Copy
+Edit
+<main>
+  <h2>Courses We Offer</h2>
+  <ul>
+    <li>Mathematics</li>
+    <li>Science</li>
+    <li>Computer Science</li>
+    <li>History</li>
+  </ul>
+</main>
+
+
+ about.html
+html
+Copy
+Edit
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSite - About Us</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>EduSite</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>About Us</h2>
+      <p>EduSite is a modern online education platform dedicated to providing high-quality educational content across various subjects.</p>
+      <p>Our mission is to make learning accessible and enjoyable for everyone, everywhere.</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 EduSite. All rights reserved.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
+🔹 courses.html
+html
+Copy
+Edit
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSite - Courses</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>EduSite</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html" class="active">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Our Courses</h2>
+      <ul>
+        <li>🌐 Web Development</li>
+        <li>🧪 Science & Technology</li>
+        <li>🧮 Mathematics</li>
+        <li>🖥️ Computer Programming</li>
+        <li>📚 History & Culture</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 EduSite. All rights reserved.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
+🔹 contact.html
+html
+Copy
+Edit
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSite - Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>EduSite</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" name="name" required /><br /><br />
+
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required /><br /><br />
+
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="5" required></textarea><br /><br />
+
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="form-status"></p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 EduSite. All rights reserved.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
+🔹 Update for js/script.js (with simple form handling)
+You can update your script.js to add basic feedback on form submission:
+
+javascript
+Copy
+Edit
+// Highlight active link
+document.querySelectorAll("nav a").forEach(link => {
+  if (link.href === window.location.href) {
+    link.classList.add("active");
+  }
+});
+
+// Simple form handler for contact page
+const form = document.getElementById("contact-form");
+if (form) {
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    document.getElementById("form-status").textContent = "Thanks for contacting us!";
+    form.reset();
+  });
+}
+
+
+<!-- Todo app -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="todo-container">
+    <h1>My To-Do List</h1>
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Add a new task...">
+      <button onclick="addTask()">Add</button>
+    </div>
+    <ul id="taskList"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+2. CSS (style.css)
+css
+Copy
+Edit
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.todo-container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 12px;
+  font-size: 16px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #e9ecef;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 4px;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  border: none;
+  color: white;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+⚙️ 3. JavaScript (script.js)
+javascript
+Copy
+Edit
+function addTask() {
+  const input = document.getElementById('taskInput');
+  const taskText = input.value.trim();
+
+  if (taskText === '') {
+    alert('Please enter a task.');
+    return;
+  }
+
+  const li = document.createElement('li');
+  li.textContent = taskText;
+
+  // Toggle complete
+  li.addEventListener('click', function () {
+    li.classList.toggle('completed');
+  });
+
+  // Delete button
+  const deleteBtn = document.createElement('button');
+  deleteBtn.textContent = 'Delete';
+  deleteBtn.className = 'delete-btn';
+  deleteBtn.addEventListener('click', function (e) {
+    e.stopPropagation(); // Prevent completing when clicking delete
+    li.remove();
+  });
+
+  li.appendChild(deleteBtn);
+  document.getElementById('taskList').appendChild(li);
+
+  input.value = ''; // Clear input
+}
+
+
+// Load tasks when the page loads
+window.onload = function () {
+  loadTasks();
+};
+
+function addTask() {
+  const input = document.getElementById('taskInput');
+  const taskText = input.value.trim();
+
+  if (taskText === '') {
+    alert('Please enter a task.');
+    return;
+  }
+
+  const task = {
+    text: taskText,
+    completed: false
+  };
+
+  let tasks = getTasksFromStorage();
+  tasks.push(task);
+  saveTasksToStorage(tasks);
+  input.value = '';
+  renderTasks();
+}
+
+function renderTasks() {
+  const taskList = document.getElementById('taskList');
+  taskList.innerHTML = ''; // Clear existing list
+
+  const tasks = getTasksFromStorage();
+
+  tasks.forEach((task, index) => {
+    const li = document.createElement('li');
+    li.textContent = task.text;
+
+    if (task.completed) {
+      li.classList.add('completed');
+    }
+
+    // Toggle complete
+    li.addEventListener('click', function () {
+      tasks[index].completed = !tasks[index].completed;
+      saveTasksToStorage(tasks);
+      renderTasks();
+    });
+
+    // Delete button
+    const deleteBtn = document.createElement('button');
+    deleteBtn.textContent = 'Delete';
+    deleteBtn.className = 'delete-btn';
+    deleteBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      tasks.splice(index, 1);
+      saveTasksToStorage(tasks);
+      renderTasks();
+    });
+
+    li.appendChild(deleteBtn);
+    taskList.appendChild(li);
+  });
+}
+
+// Helpers to interact with localStorage
+function getTasksFromStorage() {
+  const tasks = localStorage.getItem('tasks');
+  return tasks ? JSON.parse(tasks) : [];
+}
+
+function saveTasksToStorage(tasks) {
+  localStorage.setItem('tasks', JSON.stringify(tasks));
+}
+
+function loadTasks() {
+  renderTasks();
+}
+
+
+Updated JavaScript (script.js) with Edit Feature:
+Replace your existing script.js with this updated version:
+
+javascript
+Copy
+Edit
+// Load tasks when the page loads
+window.onload = function () {
+  loadTasks();
+};
+
+function addTask() {
+  const input = document.getElementById('taskInput');
+  const taskText = input.value.trim();
+
+  if (taskText === '') {
+    alert('Please enter a task.');
+    return;
+  }
+
+  const task = {
+    text: taskText,
+    completed: false
+  };
+
+  let tasks = getTasksFromStorage();
+  tasks.push(task);
+  saveTasksToStorage(tasks);
+  input.value = '';
+  renderTasks();
+}
+
+function renderTasks() {
+  const taskList = document.getElementById('taskList');
+  taskList.innerHTML = '';
+
+  const tasks = getTasksFromStorage();
+
+  tasks.forEach((task, index) => {
+    const li = document.createElement('li');
+
+    const taskSpan = document.createElement('span');
+    taskSpan.textContent = task.text;
+    if (task.completed) {
+      taskSpan.classList.add('completed');
+    }
+
+    taskSpan.addEventListener('click', function () {
+      tasks[index].completed = !tasks[index].completed;
+      saveTasksToStorage(tasks);
+      renderTasks();
+    });
+
+    // Edit button
+    const editBtn = document.createElement('button');
+    editBtn.textContent = 'Edit';
+    editBtn.className = 'edit-btn';
+    editBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      editTask(index);
+    });
+
+    // Delete button
+    const deleteBtn = document.createElement('button');
+    deleteBtn.textContent = 'Delete';
+    deleteBtn.className = 'delete-btn';
+    deleteBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      tasks.splice(index, 1);
+      saveTasksToStorage(tasks);
+      renderTasks();
+    });
+
+    li.appendChild(taskSpan);
+    li.appendChild(editBtn);
+    li.appendChild(deleteBtn);
+    taskList.appendChild(li);
+  });
+}
+
+function editTask(index) {
+  const tasks = getTasksFromStorage();
+  const li = document.getElementById('taskList').children[index];
+
+  const currentText = tasks[index].text;
+  li.innerHTML = '';
+
+  const input = document.createElement('input');
+  input.type = 'text';
+  input.value = currentText;
+  input.className = 'edit-input';
+
+  const saveBtn = document.createElement('button');
+  saveBtn.textContent = 'Save';
+  saveBtn.className = 'edit-btn';
+
+  saveBtn.addEventListener('click', function () {
+    const updatedText = input.value.trim();
+    if (updatedText) {
+      tasks[index].text = updatedText;
+      saveTasksToStorage(tasks);
+      renderTasks();
+    }
+  });
+
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      saveBtn.click();
+    }
+  });
+
+  li.appendChild(input);
+  li.appendChild(saveBtn);
+}
+
+function getTasksFromStorage() {
+  const tasks = localStorage.getItem('tasks');
+  return tasks ? JSON.parse(tasks) : [];
+}
+
+function saveTasksToStorage(tasks) {
+  localStorage.setItem('tasks', JSON.stringify(tasks));
+}
+
+function loadTasks() {
+  renderTasks();
+}
+🎨 Add to CSS (style.css) for Edit Styling:
+css
+Copy
+Edit
+.edit-btn {
+  background-color: #007bff;
+  border: none;
+  color: white;
+  padding: 4px 8px;
+  margin-left: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.edit-btn:hover {
+  background-color: #0069d9;
+}
+
+.edit-input {
+  padding: 5px;
+  font-size: 14px;
+  width: 60%;
+  margin-right: 5px;
+}
+
